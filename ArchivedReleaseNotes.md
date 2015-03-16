@@ -1,3 +1,5 @@
+> **Cette page référence les anciennes Release notes. Les Release notes actuelles sont avec les [releases](../../releases).**
+
 ### 1.5 ###
   * Pacman : Dans Pacman Start, ajout d'un choix pour pouvoir générer un client JSF au lieu de GWT ou Swing.
   * Pacman : Ajout d'un plugin pour regrouper plusieurs fichiers requirements (exigences) en un seul fichier
