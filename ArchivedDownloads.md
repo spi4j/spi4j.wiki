@@ -1,6 +1,8 @@
-_Pour récupérer un fichier, cliquer sur le lien du fichier puis sur l'icône "télécharger" dans le haut de la page qui s'affiche._
+> **Cette page référence les anciens téléchargements. Les téléchargements actuels sont dans [releases](../../releases).**
 
 ### Documentations ###
+
+_Pour récupérer un fichier, cliquer sur le lien du fichier puis sur l'icône "télécharger" dans le haut de la page qui s'affiche._
 
 [Introduction Spi4J Pacman](https://drive.google.com/file/d/0B_CIqBpjpa16WHA2UGI5bDFaQ2c/edit?usp=sharing)
 
