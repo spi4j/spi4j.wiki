@@ -1,0 +1,60 @@
+_Pour récupérer un fichier, cliquer sur le lien du fichier puis sur l'icône "télécharger" dans le haut de la page qui s'affiche._
+
+### Documentations ###
+
+[Introduction Spi4J Pacman](https://drive.google.com/file/d/0B_CIqBpjpa16WHA2UGI5bDFaQ2c/edit?usp=sharing)
+
+[Présentations](https://drive.google.com/file/d/0B_CIqBpjpa16N1FfRnJLWXJHNkU/edit?usp=sharing)
+
+[Guides Architecture](https://drive.google.com/file/d/0B_CIqBpjpa16QjFHbTFOeU8wemc/edit?usp=sharing)
+
+[Guides Utilisateur](https://drive.google.com/file/d/0B_CIqBpjpa16ZVhsRGowX3kweEU/edit?usp=sharing)
+
+[Formation "architecte applicatif"](https://drive.google.com/file/d/0B_CIqBpjpa16ZUxUTmpmY2N6VWc/edit?usp=sharing)
+
+[Formation "concepteur-développeur"](https://drive.google.com/file/d/0B_CIqBpjpa16S3I5SlB6YldxTjg/edit?usp=sharing) avec TD, [workspace corrigé](https://spi4j.googlecode.com/files/workspace_td.zip)
+
+[Formation "analyste"](https://drive.google.com/file/d/0B_CIqBpjpa16QWRjZUNocW14UHc/edit?usp=sharing)
+
+### Dernière version (1.5) ###
+Update site Eclipse contenant les plugins Pacman v1.5 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16T3hUcXJUVktWWFU/view?usp=sharing'>fr.pacman.update_1.5.0.zip</a>.
+
+Librairies packagées de Spi4J v1.5 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16cURESzFyNHdCOFE/view?usp=sharing'>spi4j-maven-repo-1.5-repository.zip</a>.
+
+Sources du projet Pacman au 15/12/2014 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16Q3hQbnNxd1JGYkE/view?usp=sharing'>pacman-20141215-sources</a>.
+
+Sources du projet Spi4J au 15/12/2014 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16T29kb2VPbHBjcDA/view?usp=sharing'>spi4j-20141215-sources</a>.
+
+### version (1.4) ###
+Update site Eclipse contenant les plugins Pacman v1.4 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16TmY3R1l4Zi1ZMFU/edit?usp=sharing'>fr.pacman.update_1.4.0.zip</a>.
+
+Librairies packagées de Spi4J v1.4 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16a3NRNkszRlp0MmM/edit?usp=sharing'>spi4j-maven-repo-1.4-repository.zip</a>.
+
+Sources du projet Pacman au 30/09/2014 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16dXdNdDc5R0V0b3c/edit?usp=sharing'>pacman-20140930-sources.zip</a>.
+
+Sources du projet Spi4J au 30/09/2014 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16R3RMZE05MFpsS0k/edit?usp=sharing'>spi4j-20140930-sources.zip</a>.
+
+### version 1.3 ###
+Update site Eclipse contenant les plugins Pacman v1.3 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16UXcwYlhtUkt3VTg/edit?usp=sharing'>fr.pacman.update_1.3.0.zip</a>.
+
+Librairies packagées de Spi4J v1.3 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16VHctZlVyeEFnTzQ/edit?usp=sharing'>spi4j-maven-repo-1.3-repository.zip</a>.
+
+Sources du projet Pacman au 16/07/2014 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16Z0Q5UWtIWkxEMVU/edit?usp=sharing'>pacman-20140716-sources.zip</a>.
+
+Sources du projet Spi4J au 16/07/2014 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16VEd4QUxIM1lEN1k/edit?usp=sharing'>spi4j-20140716-sources.zip</a>.
+
+### version 1.2 ###
+Update site Eclipse contenant les plugins Pacman v1.2 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16WVNzUGktb2Q2Ulk/edit?usp=sharing'>fr.pacman.update_1.2.0.zip</a>.
+
+Librairies packagées de Spi4J v1.2 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16UFZURUhxOVlESFU/edit?usp=sharing'>spi4j-maven-repo-1.2-repository.zip</a>.
+
+Sources du projet Pacman au 28/04/2014 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16MGJESkMxSkJ1Qk0/edit?usp=sharing'>pacman-20140428-sources.zip</a>.
+
+Sources du projet Spi4J au 28/04/2014 : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16c3ZORzdnSGlob3c/edit?usp=sharing'>spi4j-20140428-sources.zip</a>.
+
+Guide Utilisateur du module Spi4J\_DocReport : <a href='https://drive.google.com/file/d/0B_CIqBpjpa16RnR6Y2E2M0hackU/edit?usp=sharing'>GUT_Spi4J_DocReport.doc</a>.
+
+
+### Archives (jusqu'à la version 1.0) ###
+
+Les archives sont téléchargeables à <a href='https://code.google.com/p/spi4j/downloads/list?can=1'>cette adresse</a>.
