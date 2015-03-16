@@ -11,7 +11,7 @@ _Au choix, l’une des 2 versions suivantes :_
   * Installation métamodèles et designers (Acceleo, SOA, Entity, Database, Requirement, Graal, Cinematic) : **http://marketplace.obeonetwork.com/**
   
 > ## 2. Version avec Obeo Designer ##
-  * Télécharger la version d’essai d’Obeo Designer avec éditeurs graphiques : **http://www.obeodesigner.com/component/content/article/430**
+  * Télécharger la version d’essai d’Obeo Designer 6 avec éditeurs graphiques : **http://www.obeodesigner.com/component/content/article/430**
   * (version Sirius-Obeo Designer community ultérieurement : **http://www.obeodesigner.com/download/**)
 
 # II. Installation générateurs de code Pacman #
