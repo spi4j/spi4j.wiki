@@ -1,1 +1,1 @@
-Welcome to the spi4j wiki!
+See [README](https://github.com/spi4j/spi4j/blob/master/README.md)
