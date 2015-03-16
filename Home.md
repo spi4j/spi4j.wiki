@@ -1,1 +1,1 @@
-See [README](https://github.com/spi4j/spi4j/blob/master/README.md)
+Voir [README](https://github.com/spi4j/spi4j/blob/master/README.md)
