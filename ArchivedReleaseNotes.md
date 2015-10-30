@@ -64,6 +64,7 @@ Pacman v0.32 nécessite **Safr@n Studio v1.3.0 mini** ou **OD4IS 6.1.2** (avec l
   * Spi4J : Faciliter la remise à null des SpiRadioButton
   * Spi4J : Ajout de la classe DaoUtils pour effectuer des count en base
   * Divers : Changement d'auteur dans la Javadoc
+
 ### 0.31 ###
   * Mise à jour des guides d'architecture et des guides utilisateurs Spi4J et Pacman
   * Pacman : Nouveau générateur pour la validation de modèle
