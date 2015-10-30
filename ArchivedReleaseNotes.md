@@ -46,6 +46,7 @@ Pacman v1.0 nécessite **Safr@n Studio v1.3.0 mini** ou **OD4IS 6.1.2** (avec la
   * Pacman : Ajouter la possibilité de typer un DTO; la finalité étant de factoriser du code en typant des DTOs.
   * Pacman : Possibilité de faire de la génération partiel à partir de l'OIS pour Entity et SOA/DTO
   * Pacman : Correction du bug de compilation lorsqu'un DTO spécifique (not persistent) inclus un autre DTO spécifique(not persistent)
+
 ### 0.32 ###
 Pacman v0.32 nécessite **Safr@n Studio v1.3.0 mini** ou **OD4IS 6.1.2** (avec la nouvelle version du méta-modèle cinématique)
   * Pacman : Ajout d'une propriété pour indiquer si le nom de la balise user code pour les méthodes de service contient le type des paramètres ou uniquement le nom de l'opération : deprecated.soa.usercode.params
